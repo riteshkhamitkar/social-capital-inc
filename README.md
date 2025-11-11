@@ -53,8 +53,8 @@ This report presents a data-driven analysis of 20 high-potential influencers for
 - **Why Selected:** Former Tesla AI Director, OpenAI founding team member. His technical credibility is unmatched in the AI/ML space. When he endorses a tool, the entire AI community pays attention.
 - **Audience:** Senior engineers, ML practitioners, AI researchers
 - **Viral Pattern:** Deep technical breakdowns that make complex topics accessible
-- **Most Viral Tweet:** His 2.6M view thread on baby learning mechanics and AI intelligence
-  - [Reference Tweet](https://x.com/karpathy/status/1984014438673113477)
+- **Most Viral Tweet:** His 5.7M view announcement of nanochat - a minimal, full-stack ChatGPT training/inference pipeline
+  - [Reference Tweet](https://x.com/karpathy/status/1977755427569111362)
 - **Engagement Style:** Thoughtful, educational, occasionally philosophical
 - **Anything.ai Angle:** Positioning as the democratization of software development through AI
 - **Hook Strategy:** See Hook #1 below
@@ -307,11 +307,11 @@ This report presents a data-driven analysis of 20 high-potential influencers for
 **"I just released nanochat - a full-stack ChatGPT clone in 8,000 lines of code. Train your own LLM for $100 in 4 hours. What if building software could feel this minimal, hackable, and educational?"**
 
 **Why This Hook:**
-- Karpathy's most viral post (5.7M views) was about nanochat - his minimal, from-scratch LLM training pipeline
-- His audience loves educational, hackable code that demystifies complex systems
-- The specific numbers ($100, 4 hours, 8,000 lines) create immediate curiosity
+- Karpathy's most viral post (5.7M views) was about nanochat - his minimal, from-scratch LLM training pipeline that weighs ~8,000 lines of clean code
+- His audience loves educational, hackable code that demystifies complex systems - the nanochat repo is designed to be "maximally forkable"
+- The specific numbers ($100, 4 hours, 8,000 lines) create immediate curiosity and match his actual viral content
 - Positions Anything.ai as continuing his philosophy of making AI accessible and understandable
-- Appeals to his belief in minimal, dependency-free, maximally forkable repositories
+- Appeals to his belief in minimal, dependency-free, readable codebases that serve as educational tools
 
 **Angle to Take:**
 - Frame Anything.ai as "nanochat for full applications" - minimal interface, maximum power
